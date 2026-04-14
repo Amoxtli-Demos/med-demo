@@ -33,6 +33,10 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# local config with credentials
+.mcp.json
+.claude/
+
 # vercel
 .vercel
 
